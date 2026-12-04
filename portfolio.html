@@ -1,0 +1,489 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Czyraine Jan P. Sabino | IT Student & Creative</title>
+
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=Instrument+Sans:wght@400;500;600&display=swap">
+
+  <style>
+    :root {
+      --bg: #0E1622;
+      --card: #16212F;
+      --text: #E8EEF4;
+      --muted: #9AA9BA;
+      --line: #2C3B4E;
+      --pink: #FF5C82;
+      --pink-text: #1A0610;
+
+      --font-heading: 'Bricolage Grotesque', 'Segoe UI', Arial, sans-serif;
+      --font-body: 'Instrument Sans', 'Segoe UI', Arial, sans-serif;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      scroll-padding-top: 70px; 
+    }
+
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family: var(--font-body);
+      font-size: 1.05rem;
+      line-height: 1.65;
+    }
+
+    a {
+      color: inherit;
+    }
+
+    a:focus-visible {
+      outline: 3px solid var(--pink);
+      outline-offset: 3px;
+    }
+
+    h1,
+    h2,
+    h3 {
+      margin: 0;
+      font-family: var(--font-heading);
+      line-height: 1.05;
+    }
+
+    h2 {
+      font-size: clamp(1.9rem, 4vw, 2.6rem);
+      font-weight: 800;
+      margin-bottom: 28px;
+    }
+
+    h3 {
+      font-size: 1.35rem;
+      font-weight: 700;
+      margin-bottom: 6px;
+    }
+
+    p {
+      max-width: 68ch;
+      margin: 0 0 14px;
+    }
+
+    section {
+      padding-top: 84px;
+    }
+
+    .wrap {
+      max-width: 1040px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 10;
+      background: var(--bg);
+      border-bottom: 1px solid var(--line);
+    }
+
+    nav {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 6px 22px;
+      padding: 14px 0;
+      font-size: 0.95rem;
+      font-weight: 500;
+    }
+
+    nav a {
+      color: var(--muted);
+      text-decoration: none;
+    }
+
+    nav a:hover {
+      color: var(--pink);
+    }
+
+    .logo {
+      margin-right: auto;
+      font-family: var(--font-heading);
+      font-size: 1.1rem;
+      font-weight: 800;
+    }
+
+    nav .logo a {
+      color: var(--text);
+    }
+
+    .hero {
+      padding-top: 64px;
+    }
+
+    .frame {
+      position: relative;
+      padding: 44px 32px;
+    }
+
+    .frame i {
+      position: absolute;
+      width: 34px;
+      height: 34px;
+      border: 4px solid var(--pink);
+    }
+
+    .frame i:nth-child(1) { top: 0;    left: 0;  border-right: 0; border-bottom: 0; }
+    .frame i:nth-child(2) { top: 0;    right: 0; border-left: 0;  border-bottom: 0; }
+    .frame i:nth-child(3) { bottom: 0; left: 0;  border-right: 0; border-top: 0; }
+    .frame i:nth-child(4) { bottom: 0; right: 0; border-left: 0;  border-top: 0; }
+
+    h1 {
+      font-size: clamp(2.6rem, 9vw, 6rem);
+      font-weight: 800;
+      letter-spacing: -0.03em;
+    }
+
+    .role {
+      margin: 18px 0 10px;
+      font-family: var(--font-heading);
+      font-size: clamp(1.1rem, 2.4vw, 1.5rem);
+      font-weight: 500;
+    }
+
+    .buttons {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-top: 26px;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 12px 22px;
+      border: 2px solid var(--text);
+      border-radius: 999px;
+      font-weight: 600;
+      text-decoration: none;
+    }
+
+    .btn-main {
+      background: var(--pink);
+      border-color: var(--pink);
+      color: var(--pink-text);
+    }
+
+    .btn:hover {
+      transform: translateY(-2px);
+    }
+
+    .about-layout {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 40px;
+    }
+
+    .facts {
+      display: grid;
+      grid-template-columns: max-content 1fr;
+      gap: 8px 28px;
+      margin: 0;
+    }
+
+    .facts dt {
+      font-weight: 600;
+    }
+
+    .facts dd {
+      margin: 0;
+      color: var(--muted);
+    }
+
+    .card-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 18px;
+    }
+
+    .card {
+      padding: 26px;
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 6px;
+    }
+
+    .card-label {
+      margin-bottom: 4px;
+      color: var(--pink);
+      font-size: 0.95rem;
+      font-weight: 600;
+    }
+
+    .card ul {
+      margin: 10px 0 0;
+      padding-left: 20px;
+    }
+
+    .thumb {
+      margin: -26px -26px 18px;
+      overflow: hidden;
+      border-radius: 6px 6px 0 0;
+    }
+
+    .thumb img {
+      display: block;
+      width: 100%;
+      height: auto;
+    }
+
+    .skills h3 {
+      margin-top: 22px;
+    }
+
+    .skills h3:first-child {
+      margin-top: 0;
+    }
+
+    .tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin: 12px 0 0;
+      padding: 0;
+      list-style: none;
+    }
+
+    .tags li {
+      padding: 3px 12px;
+      border: 1px solid var(--line);
+      border-radius: 999px;
+      color: var(--muted);
+      font-size: 0.88rem;
+    }
+
+    .gallery {
+      columns: 3 240px;
+      column-gap: 14px;
+    }
+
+    .gallery img {
+      display: block;
+      width: 100%;
+      height: auto;
+      margin-bottom: 14px;
+      border-radius: 4px;
+      break-inside: avoid;
+    }
+
+    footer {
+      margin-top: 90px;
+      padding: 28px 0;
+      border-top: 1px solid var(--line);
+      color: var(--muted);
+      font-size: 0.92rem;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      .btn:hover { transform: none; }
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <div class="wrap">
+      <nav aria-label="Main">
+        <span class="logo"><a href="#top">Czy Sabino</a></span>
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#experience">Experience</a>
+        <a href="#creative">Creative works</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top" class="wrap">
+
+    <section class="hero">
+      <div class="frame">
+        <i></i><i></i><i></i><i></i>
+        <h1>Czyraine Jan P. Sabino</h1>
+        <p class="role">Creative IT student, aspiring web developer, photographer and videographer</p>
+        <p>Hi, I’m Czy! I’m an IT student who loves building websites and making them look good, and I take the same care with every photo, video and drawing I make.</p>
+        <div class="buttons">
+          <a class="btn btn-main" href="#projects">Explore my projects</a>
+          <a class="btn" href="#about">More about me</a>
+          <a class="btn" href="#creative">View my creative works</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="about">
+      <h2>About me</h2>
+      <div class="about-layout">
+        <div>
+          <p>I’m a third-year Bachelor of Science in Information Technology student at New Era University. I got into tech because I was curious how websites and apps work, and why some are so much nicer to use than others.</p>
+          <p>Web development and UI/UX design are my favorite parts of IT. I like sketching out layouts, trying different visual styles and making sure a design works as well as it looks.</p>
+          <p>Outside class, I take photos, shoot videos, edit and make graphic designs. Working with a camera taught me a lot about composition and storytelling, and I carry that into everything I build.</p>
+        </div>
+
+        <dl class="facts">
+          <dt>Nickname</dt><dd>Czy</dd>
+          <dt>Education</dt><dd>BS Information Technology</dd>
+          <dt>School</dt><dd>New Era University</dd>
+          <dt>Level</dt><dd>Third-year student</dd>
+          <dt>Focus</dt><dd>Web development, UI/UX design</dd>
+          <dt>Creative</dt><dd>Photography, videography, graphic design</dd>
+          <dt>Also into</dt><dd>Drawing, photo editing, makeup, visual arts</dd>
+        </dl>
+      </div>
+    </section>
+
+    <section id="projects">
+      <h2>Projects</h2>
+      <div class="card-grid">
+
+        <article class="card">
+          <div class="thumb"><img src="librarymanagement.png" alt="LMS Screenshot"></div>
+          <div class="card-label">Web development · Information Management 2</div>
+          <h3>NEU Library Visitor Management System</h3>
+          <p>A web app that helps manage and monitor visitors at the New Era University Library.</p>
+          <ul>
+            <li>Student and faculty registration and login</li>
+            <li>Administrator dashboard</li>
+            <li>Visitor record management</li>
+            <li>Charts for visitor data</li>
+            <li>QR code functionality</li>
+          </ul>
+        </article>
+
+        <article class="card">
+          <div class="thumb"><img src="adoptease.png" alt="AdoptEase Screenshot"></div>
+          <div class="card-label">Java group project · Data Structures and Algorithms</div>
+          <h3>AdoptEase</h3>
+          <p>A Java desktop application for an adoption-related system, built for a Data Structures and Algorithms course.</p>
+          <ul>
+            <li>Graphical interface built with JavaFX</li>
+            <li>Sorting and searching algorithms</li>
+            <li>Queue and stack data structures</li>
+            <li>Built collaboratively with a team</li>
+          </ul>
+        </article>
+
+        <article class="card">
+          <div class="thumb"><img src="unieventcomp.png" alt="Event Companion Screenshot"></div>
+          <div class="card-label">UI/UX design · System Analysis and Design</div>
+          <h3>University Event Companion</h3>
+          <p><b>Proposed application and design project</b>, not a completed or deployed app.</p>
+          <p>A concept for a mobile app that puts university event information in one place and improves communication between students and organizers, based on real student difficulties finding event details.</p>
+          <ul>
+            <li>Event announcements and updates</li>
+            <li>Campus venue navigation</li>
+            <li>Organizer-to-student messaging</li>
+            <li>Event creation, venue booking and attendance monitoring</li>
+          </ul>
+        </article>
+
+      </div>
+    </section>
+
+    <section id="skills" class="skills">
+      <h2>Skills</h2>
+      <div class="card-grid">
+
+        <div class="card">
+          <h3>Programming</h3>
+          <ul class="tags">
+            <li>Java</li><li>Python</li><li>JavaScript</li><li>HTML</li><li>CSS</li><li>PHP</li><li>SQL</li>
+          </ul>
+          <h3>Tools</h3>
+          <ul class="tags">
+            <li>VS Code</li><li>Eclipse</li><li>IntelliJ IDEA</li><li>PyCharm</li><li>GitHub</li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <h3>Design and creative</h3>
+          <ul class="tags">
+            <li>UI/UX design</li><li>Website layout</li><li>Graphic design</li><li>Photo editing</li>
+            <li>Photography</li><li>Videography</li><li>Visual storytelling</li><li>Multimedia production</li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <h3>Professional</h3>
+          <ul class="tags">
+            <li>Attention to detail</li><li>Creativity</li><li>Teamwork</li>
+            <li>Communication</li><li>Adaptability</li><li>Problem-solving</li>
+          </ul>
+        </div>
+
+      </div>
+    </section>
+
+    <section id="experience">
+      <h2>Experience</h2>
+      <div class="card-grid">
+
+        <article class="card">
+          <h3>Hudyat, NEU Student Publication</h3>
+          <div class="card-label">Chief Videographer</div>
+          <p>I joined as a trainee videographer and now lead the video side. I cover events and help plan and produce our video materials.</p>
+          <p><b>Best Videographer</b> award in my first year.</p>
+        </article>
+
+        <article class="card">
+          <h3>District Multimedia Team</h3>
+          <div class="card-label">Videographer and photographer</div>
+          <p>For about three years, I’ve covered district events with photos and videos as part of a documentation team, capturing the moments that matter.</p>
+        </article>
+
+      </div>
+    </section>
+
+    <section id="creative">
+      <h2>Creative works</h2>
+      <div class="gallery">
+        <img src="photo1.jpg"  alt="grad" loading="lazy">
+        <img src="photo2.png"  alt="inktober2021 drawing" loading="lazy">
+        <img src="photo3.png"  alt="manunggul jar" loading="lazy">
+        <img src="photo4.png"  alt="layout" loading="lazy">
+        <img src="photo5.JPG"  alt="the ruins" loading="lazy">
+        <img src="photo6.png"  alt="inktober2021 drawing" loading="lazy">
+        <img src="photo7.jpg"  alt="vico" loading="lazy">
+        <img src="photo8.png"  alt="digital poster" loading="lazy">
+        <img src="photo9.jpg"  alt="elyu" loading="lazy">
+        <img src="photo10.jpg" alt="up cat" loading="lazy">
+        <img src="photo11.png" alt="drawing" loading="lazy">
+        <img src="photo12.jpg" alt="portrait" loading="lazy">
+        <img src="photo13.jpg" alt="oble" loading="lazy">
+        <img src="photo14.png" alt="museum" loading="lazy">
+        <img src="photo15.jpg" alt="portrait" loading="lazy">
+      </div>
+    </section>
+
+    <section id="contact">
+      <h2>Let’s connect</h2>
+      <p>Have an opportunity, a collaboration or a project in mind? Or just want to talk tech, design or photography? Send me a message. I’d love to hear from you.</p>
+      <div class="buttons">
+        <a class="btn btn-main" href="mailto:czyyysabino@gmail.com">czyyysabino@gmail.com</a>
+        <a class="btn" href="https://github.com/czyysabino">GitHub</a>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <div class="wrap">© 2026 Czyraine Jan P. Sabino. BS Information Technology, New Era University.</div>
+  </footer>
+
+</body>
+</html>
